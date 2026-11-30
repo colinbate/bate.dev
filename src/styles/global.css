@@ -71,6 +71,23 @@ mark {
     font-weight: bold;
 }
 
+.prose pre.mermaid {
+    margin-block: 2rem;
+    overflow-x: auto;
+    border: 1px solid color-mix(in srgb, var(--color-accent-400) 25%, transparent);
+    border-radius: 0.5rem;
+    background: #18181b;
+    padding: 1.5rem;
+    text-align: center;
+}
+
+.prose pre.mermaid svg {
+    width: auto;
+    max-width: 100%;
+    height: auto;
+    margin-inline: auto;
+}
+
 :root {
     --astro-code-color-text: #fff;
     --astro-code-color-background: #18181b;

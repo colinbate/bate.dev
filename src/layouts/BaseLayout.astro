@@ -51,3 +51,31 @@ const {
         <Footer />
     </body>
 </html>
+
+<script>
+    const diagrams = document.querySelectorAll<HTMLElement>(
+        ".mermaid:not([data-processed])",
+    );
+
+    if (diagrams.length > 0) {
+        const { default: mermaid } = await import("mermaid");
+
+        mermaid.initialize({
+            startOnLoad: false,
+            theme: "dark",
+            securityLevel: "strict",
+            themeVariables: {
+                background: "#09090b",
+                primaryColor: "#422006",
+                primaryTextColor: "#e4e4e7",
+                primaryBorderColor: "#facc15",
+                lineColor: "#a1a1aa",
+                secondaryColor: "#18181b",
+                tertiaryColor: "#27272a",
+                fontFamily: "Recursive, ui-sans-serif, system-ui, sans-serif",
+            },
+        });
+
+        await mermaid.run({ nodes: diagrams });
+    }
+</script>
