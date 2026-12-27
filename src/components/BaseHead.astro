@@ -1,6 +1,7 @@
 ---
 import "../styles/global.css";
 import SEO from "./Seo.astro";
+import { SITE_TITLE } from "$data/constants";
 interface Props {
     title: string;
     description: string;
@@ -50,6 +51,12 @@ const {
 <meta
     name="keywords"
     content="developer,coding,svelte,web,tools,games,blog,portfolio"
+/>
+<link
+    rel="alternate"
+    type="application/rss+xml"
+    title={`${SITE_TITLE} | Blog`}
+    href={new URL("/rss.xml", Astro.site)}
 />
 <link rel="me" href="https://colinbate.com/" />
 <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" />

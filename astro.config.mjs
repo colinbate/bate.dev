@@ -67,7 +67,7 @@ export default defineConfig({
     drafts: true,
   },
   site: "https://bate.dev",
-  integrations: [mdx(), svelte(), sitemap() /*, compress({ SVG: false })*/],
+  integrations: [mdx(), svelte(), sitemap()],
   vite: {
     oxc: {
       jsx: {
